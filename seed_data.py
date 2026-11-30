@@ -805,7 +805,296 @@ SEED_PALMIYE = {
     "gallery": ["ekran-1.jpg", "ekran-2.jpg", "ekran-3.jpg", "ekran-4.jpg", "ekran-5.jpg", "ekran-6.jpg"],
 }
 
-SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE]
+SEED_PB = {
+    "slug": "palmiye-belediyesi",
+    "name": "Palmiye Belediyesi",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/palmiye-belediyesi",
+    "download_url": None,
+    "download_file": "PalmiyeBelediyesi_Windows.zip",
+    "updated_at": "",
+    "cover": "palmiye-belediyesi-oyun.png",
+    "tagline": "Şehri kur, yönet, kriz çöz: yollar, bütçe, banka ve afetler",
+    "desc": "Boş arsalardan koca bir şehir çıkar. Yol çiz, bölge (konut, ticari, sanayi) belirle, elektrik ve su ver, itfaiye, polis ve ambulans kur. Hava olayları, yangın, suç ve kazalarla başa çık, mahalle sakinlerinin mutluluk balonlarını takip et. Banka ve kredi, bütçe paneli, teşvik/reklam/güzelleştirme projeleriyle şehri büyüt. Tüm görseller ve sesler kodla üretilmiştir.",
+    "tags": [
+        "Godot",
+        "Simülasyon",
+        "Şehir kurma",
+        "Strateji"
+    ],
+    "features": [
+        "Bölgeleme: konut, ticari ve sanayi; bina silüetli arsalar",
+        "İtfaiye, polis, ambulans ve hareket eden acil durum araçları",
+        "Hava olayları, yangın, suç ve kazalar",
+        "Banka, kredi ve ayrıntılı bütçe paneli",
+        "Stadyum, üniversite, rüzgâr türbini ve daha fazla bina",
+        "Teşvik, reklam ve güzelleştirme projeleri; mutluluk balonları",
+        "Hedef sistemi ve otomatik kayıt"
+    ],
+    "changelog": [
+        {
+            "version": "3.0",
+            "date": "2026-11-27",
+            "text": "Gelişme dengesi, afetler, acil durum araçları, mutluluk balonları ve belediye projeleri eklendi."
+        }
+    ],
+    "version": "3.0",
+    "gallery": [
+        "ekran-1.jpg",
+        "ekran-2.jpg",
+        "ekran-3.jpg",
+        "ekran-4.jpg"
+    ]
+}
+
+SEED_PT = {
+    "slug": "palmiye-tatil-koyu",
+    "name": "Palmiye Tatil Köyü",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/palmiye-tatil-koyu",
+    "download_url": None,
+    "download_file": "PalmiyeTatilKoyu_Windows.zip",
+    "updated_at": "",
+    "cover": "palmiye-tatil-koyu-oyun.png",
+    "tagline": "Sahilde tatil köyü kur, misafirleri mutlu et, 5 yıldıza ulaş",
+    "desc": "Bir kumsal arsasında tatil köyü tycoon'u. Oda blokları, bungalovlar ve suitler yap; restoran, bar, havuz, aquapark, spa ve gece kulübüyle misafirleri eğlendir. Fiyatları ve pazarlamayı ayarla, personel çalıştır, misafir yorumlarını oku ve yıldız puanını yükselt. Tüm görseller ve sesler kodla üretilmiştir.",
+    "tags": [
+        "Godot",
+        "Simülasyon",
+        "Tycoon",
+        "Yönetim"
+    ],
+    "features": [
+        "27 farklı yapı: konaklama, yeme-içme, eğlence, hizmet ve dekor",
+        "Fiyat ve pazarlama paneli, personel yönetimi",
+        "Misafir ihtiyaçları, yorumları ve yıldız puanı",
+        "Aquapark, spa, gece kulübü, mini golf ve daha fazlası",
+        "Gece-gündüz, hava durumu ve sezon etkisi",
+        "Hedefler ve otomatik kayıt"
+    ],
+    "changelog": [
+        {
+            "version": "1.0",
+            "date": "2026-11-27",
+            "text": "İlk sürüm."
+        }
+    ],
+    "version": "1.0",
+    "gallery": [
+        "ekran-1.jpg",
+        "ekran-2.jpg",
+        "ekran-3.jpg",
+        "ekran-4.jpg",
+        "ekran-5.jpg"
+    ]
+}
+
+SEED_PL = {
+    "slug": "palmiye-lokantasi",
+    "name": "Palmiye Lokantası",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/palmiye-lokantasi",
+    "download_url": None,
+    "download_file": "PalmiyeLokantasi_Windows.zip",
+    "updated_at": "",
+    "cover": "palmiye-lokantasi-oyun.png",
+    "tagline": "Küçük lokantandan büyük bir restoran zinciri çıkar",
+    "desc": "Lokanta yönetimi simülasyonu. Masa, mutfak istasyonu ve dekor yerleştir, garson ve aşçı al, menüyü ve fiyatları ayarla, memnuniyeti yüksek tut. Yerleştirdiğin eşyaları Taşı aracıyla yeniden düzenleyebilirsin. Heykel, şömine, süs havuzu ve piyano gibi dekorlar ambiyansı yükseltir. Tüm görseller ve sesler kodla üretilmiştir.",
+    "tags": [
+        "Godot",
+        "Simülasyon",
+        "Restoran",
+        "Yönetim"
+    ],
+    "features": [
+        "Masa, mutfak istasyonu ve servis noktası yerleştirme",
+        "Taşı aracı: eşyaları ücretsiz yeniden konumlandır",
+        "Personel işe alma, menü ve fiyat ayarı",
+        "Yeni dekorlar: heykel, şömine, süs havuzu, kuyruklu piyano",
+        "Müşteri memnuniyeti, yorumlar ve hedefler",
+        "Mekân genişletme, hava ve olay sistemi"
+    ],
+    "changelog": [
+        {
+            "version": "2.0",
+            "date": "2026-11-30",
+            "text": "Taşı aracı, 4 yeni dekor eklendi, masalar biraz küçüldü."
+        },
+        {
+            "version": "1.0",
+            "date": "2026-11-28",
+            "text": "İlk sürüm."
+        }
+    ],
+    "version": "2.0",
+    "gallery": [
+        "ekran-1.jpg",
+        "ekran-2.jpg",
+        "ekran-3.jpg"
+    ]
+}
+
+SEED_PC = {
+    "slug": "palmiye-ciftligi",
+    "name": "Palmiye Çiftliği",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/palmiye-ciftligi",
+    "download_url": None,
+    "download_file": "PalmiyeCiftligi_Windows.zip",
+    "updated_at": "",
+    "cover": "palmiye-ciftligi-oyun.png",
+    "tagline": "Tarlanı ek, hayvanlarını besle, ürünlerini pazarda sat",
+    "desc": "Köy ve çiftlik yaşamı simülasyonu. Tarla sür, ekin yetiştir, kümes, ahır ve ağıl kur, arıcılık yap. Değirmen, fırın, peynir ve reçel atölyeleriyle ürünlerini işle, pazarda sat. Mevsimler, hava ve köy sakinleriyle dolu bir çiftlik. Tüm görseller ve sesler kodla üretilmiştir.",
+    "tags": [
+        "Godot",
+        "Simülasyon",
+        "Çiftlik",
+        "Yönetim"
+    ],
+    "features": [
+        "Tarla, sulama başlığı ve traktör garajı",
+        "Kümes, ahır, ağıl, arı kovanı, çoban köpeği",
+        "Değirmen, fırın, peynir ve reçel atölyeleri",
+        "Depo ve pazar fiyatları, pazar tezgâhı",
+        "Mevsimler, hava ve köy yaşamı",
+        "Köy evi, çeşme, kahvehane ve dekorlar"
+    ],
+    "changelog": [
+        {
+            "version": "1.0",
+            "date": "2026-11-28",
+            "text": "İlk sürüm."
+        }
+    ],
+    "version": "1.0",
+    "gallery": [
+        "ekran-1.jpg",
+        "ekran-2.jpg",
+        "ekran-3.jpg"
+    ]
+}
+
+SEED_PV = {
+    "slug": "palmiye-vadisi",
+    "name": "Palmiye Vadisi",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/palmiye-vadisi",
+    "download_url": None,
+    "download_file": "PalmiyeVadisi_Windows.zip",
+    "updated_at": "",
+    "cover": "palmiye-vadisi-oyun.png",
+    "tagline": "3B açık dünya köy ve çiftlik gezisi, birinci şahıs kamera",
+    "desc": "Birinci şahıs bakışlı 3B bir köy ve çiftlik oyunu. Vadide dolaş, tarla sür, ekin dik, hayvanlara bak ve besle, atölyelerde ürün işle, pazarda sat. Sipariş panosundan görev al, seviye atla, etkinliklere ve başarımlara katıl. Tüm görseller ve sesler kodla üretilmiştir.",
+    "tags": [
+        "Godot",
+        "3B",
+        "Çiftçilik",
+        "Açık dünya"
+    ],
+    "features": [
+        "3B açık dünya köy, birinci şahıs kamera",
+        "Hayvan bakımı ve yemleme, kümes ve otlak",
+        "5 yeni ekin, 6 tarla, bahçe",
+        "5 atölye ve pazar",
+        "Seviye/XP sistemi, 24 görev ve sipariş panosu",
+        "Köy etkinlikleri ve başarımlar, gece-gündüz"
+    ],
+    "changelog": [
+        {
+            "version": "2.1",
+            "date": "2026-11-30",
+            "text": "Evlerdeki titreme (z-fighting) düzeltildi."
+        },
+        {
+            "version": "2.0",
+            "date": "2026-11-29",
+            "text": "Hayvan bakımı, atölyeler, görevler, siparişler, etkinlikler."
+        }
+    ],
+    "version": "2.1",
+    "gallery": [
+        "ekran-1.jpg",
+        "ekran-2.jpg",
+        "ekran-3.jpg",
+        "ekran-4.jpg",
+        "ekran-5.jpg",
+        "ekran-6.jpg"
+    ]
+}
+
+SEED_PY = {
+    "slug": "palmiye-yaris",
+    "name": "Palmiye Yarış",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/palmiye-yaris",
+    "download_url": None,
+    "download_file": "PalmiyeYaris_Windows.zip",
+    "updated_at": "",
+    "cover": "palmiye-yaris-oyun.png",
+    "tagline": "4 pist, 5 araç, drift ve şampiyona: arcade yarış",
+    "desc": "Arcade tarzı 3B yarış oyunu. Sahil, orman, gece şehri ve drift arenasında yarış; hızlı yarış, şampiyona, hayalet destekli zaman turu ve 120 saniyelik drift modunu dene. Garajda araç satın al, motor, lastik ve nitroyu yükselt, boyanı seç. Tüm görseller ve sesler kodla üretilmiştir.",
+    "tags": [
+        "Godot",
+        "3B",
+        "Yarış",
+        "Drift"
+    ],
+    "features": [
+        "4 pist: sahil, orman, neon şehir, drift arenası",
+        "5 araç, yükseltmeler ve 10 boya rengi",
+        "Hızlı yarış (5 rakip), şampiyona, zaman turu + hayalet",
+        "Drift modu: kombo çarpanı ve madalyalar",
+        "Nitro, fren izleri, 3 kamera modu",
+        "Gamepad desteği"
+    ],
+    "changelog": [
+        {
+            "version": "2.0",
+            "date": "2026-11-30",
+            "text": "Takip kamerası arkaya alındı."
+        },
+        {
+            "version": "1.0",
+            "date": "2026-11-29",
+            "text": "İlk sürüm."
+        }
+    ],
+    "version": "2.0",
+    "gallery": [
+        "ekran-1.jpg",
+        "ekran-2.jpg",
+        "ekran-3.jpg",
+        "ekran-4.jpg",
+        "ekran-5.jpg"
+    ]
+}
+
+
+SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY]
 
 
 def _empty(v):

@@ -3,8 +3,19 @@
   "visits_by_day": {
     "2026-11-12": 4
   },
-  "plays": {},
-  "downloads": {},
+  "plays": {
+    "palmiye-belediyesi": 1,
+    "palmiye-tatil-koyu": 1,
+    "palmiye-lokantasi": 1,
+    "palmiye-ciftligi": 1,
+    "palmiye-vadisi": 1,
+    "palmiye-yaris": 1
+  },
+  "downloads": {
+    "palmiye-korfezi": 1,
+    "palmiye-yaris": 1,
+    "palmiye-vadisi": 1
+  },
   "likes": {},
   "liked_by": {}
 }
