@@ -1094,7 +1094,42 @@ SEED_PY = {
 }
 
 
-SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY]
+SEED_MU = {
+    "slug": "murisnica",
+    "name": "Murişnica",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/murisnica",
+    "download_url": None,
+    "download_file": "Murisnica_Windows.zip",
+    "updated_at": "",
+    "cover": "murisnica-oyun.png",
+    "tagline": "İzometrik 3B kâğıt fabrikası: ormandan rafa, rakiplerle yarış",
+    "desc": "Ormandan kesilen ağaçları konveyörlerle işleyip kâğıda, deftere, kitaba ve dergiye çeviren izometrik 3B fabrika yönetim oyunu. Personel, kalite, kirlilik ve arızaları yönet; siparişleri ve bölgesel siparişleri teslim et, Ar-Ge ile yeni teknolojiler aç, haritayı genişlet. Rakip firmalarla fiyat savaşına gir, ittifaklar kur, büyük olaylarda (grev, deprem, fuar) karar ver. Kampanya, sonsuz holding ve sandbox modları var. Hem esprili hem ciddi. Tüm görseller ve sesler kodla üretilmiştir.",
+    "tags": ["Godot", "3B", "Fabrika", "Strateji"],
+    "features": [
+        "İzometrik 3B fabrika kurma, serbest kamera",
+        "11 ürün: kâğıt, defter, kitap, ambalaj, dergi ve daha fazlası",
+        "Personel, kalite, kirlilik, arıza ve Ar-Ge sistemi",
+        "Bölgesel siparişler, 4 farklı arsa teması ve ittifaklar",
+        "2 rakip firma, fiyat savaşı ve satın alma",
+        "Büyük olaylar, dinamik müzik, kampanya + sonsuz + sandbox"
+    ],
+    "changelog": [
+        {"version": "16", "date": "2026-12-12", "text": "Büyük rastgele olaylar ve 3 müzik teması."},
+        {"version": "15", "date": "2026-12-11", "text": "İkinci rakip ve bölgesel ittifaklar."},
+        {"version": "14", "date": "2026-12-10", "text": "Rakip firma Kâğıtsan A.Ş."},
+        {"version": "13", "date": "2026-12-09", "text": "Sandbox ve sonsuz holding modu."}
+    ],
+    "version": "16",
+    "gallery": ["ekran-1.jpg", "ekran-2.jpg", "ekran-3.jpg", "ekran-4.jpg", "ekran-5.jpg"]
+}
+
+
+SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY, SEED_MU]
 
 
 def _empty(v):
