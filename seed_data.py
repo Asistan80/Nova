@@ -1129,7 +1129,45 @@ SEED_MU = {
 }
 
 
-SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY, SEED_MU]
+SEED_GK = {
+    "slug": "gok-kartali",
+    "name": "Gök Kartalı 3D",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": "/oyna/gok-kartali",
+    "download_url": None,
+    "download_file": "Gok_Kartali_Windows.zip",
+    "updated_at": "",
+    "cover": "gok-kartali-oyun.png",
+    "tagline": "3B uçuş: savaş, görev ve kendi havayolunu kur",
+    "desc": "Tarayıcıda oynanan 3B uçak oyunu. Savaş uçağıyla dalga savaşına gir, görev uç ya da serbest dolaş. Havayolu modunda yolcu ve yük taşı: yolcular otobüsle, yükler tırla gelir, uçağa binerler; piste taksi yap, kalk, indir. Sis, fırtına, gece ve rüzgârda uç; yakıtı ve motor arızasını yönet. Kazandığın parayla havalimanlarını geliştir, yeni uçaklar al ve filonu otomatik seferlere çıkar.",
+    "tags": ["Tarayıcı", "3B", "Uçak", "Three.js", "Tycoon"],
+    "features": [
+        "Savaş, görev ve serbest uçuş modları",
+        "Havayolu modu: yolcu ve kargo seferleri, 5 havalimanı",
+        "Otobüsle gelen yolcular, tırla gelen yükler, binme ve inme sahneleri",
+        "10 farklı uçak: küçük propelörlü, bölge uçağı, yolcu jeti, kargo ve geniş gövdeli",
+        "Sis, fırtına, gece ve rüzgâr; yakıt, motor arızası ve acil iniş",
+        "Tıbbi acil görevler ve 13 başarım",
+        "Havalimanı yükseltmeleri, filo yönetimi ve otomatik seferler",
+        "Kayıt dışa/içe aktarma, Windows paketi"
+    ],
+    "changelog": [
+        {"version": "9", "date": "2026-12-16", "text": "Ekonomi dengesi ve Windows paketi."},
+        {"version": "8", "date": "2026-12-16", "text": "Hava durumu, yakıt, motor arızası, tıbbi görevler ve başarımlar."},
+        {"version": "7", "date": "2026-12-16", "text": "Yolcu jetleri ve kargo uçakları; otobüs ve tır ile yükleme."},
+        {"version": "4", "date": "2026-12-15", "text": "Havayolu modu: görevler, havalimanı yönetimi ve filo."},
+        {"version": "1", "date": "2026-12-14", "text": "İlk sürüm."}
+    ],
+    "version": "9",
+    "gallery": ["ekran-1.jpg", "ekran-2.jpg", "ekran-3.jpg", "ekran-4.jpg", "ekran-5.jpg"]
+}
+
+
+SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY, SEED_MU, SEED_GK]
 
 
 def _empty(v):
