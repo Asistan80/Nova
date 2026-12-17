@@ -1167,7 +1167,43 @@ SEED_GK = {
 }
 
 
-SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY, SEED_MU, SEED_GK]
+SEED_YV = {
+    "slug": "yaban-vadisi",
+    "name": "Yaban Vadisi",
+    "kind": "oyun",
+    "status": "playable",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": None,
+    "download_url": None,
+    "download_file": "Yaban_Vadisi_Windows.zip",
+    "updated_at": "",
+    "cover": "yaban-vadisi-oyun.png",
+    "tagline": "Sakin ve gerçekçi 3B avcılık: iz sür, kamyonetle gez, fotoğraf çek",
+    "desc": "Godot ile yapılmış sakin, gerçekçi 3B avcılık oyunu. Geyik, yaban domuzu, kaya keçisi ve kurtların yaşadığı geniş bir vadide rüzgâr, koku ve sese göre hareket eden hayvanları izle. Mermi düşüşü ve rüzgâr hesaplı 5 farklı silah, kan izi takibi, etik av kotası ve fotoğraf modu var. Kamyonetle vadiyi gez, yakıt ve hasarı yönet; yağmur, fırtına, sis, gece ve soğukta hayatta kal. Kampta uyu, atölyede araç ve ekipmanını yükselt, kazandığın parayla yeni silah al. Tüm görseller ve sesler kodla üretilmiştir. Windows için indirilebilir paket olarak sunulur.",
+    "tags": ["Godot", "3B", "Avcılık", "Açık dünya"],
+    "features": [
+        "Görme, koku ve işitmeyle tepki veren hayvanlar: geyik, yaban domuzu, kaya keçisi, kurt",
+        "5 silah, gerçekçi mermi düşüşü ve rüzgâr, kan izi takibi, etik av kotası",
+        "Sürülebilir kamyonet: vites, yakıt, hasar, far, fare ile etrafa bakma",
+        "Yağmur, fırtına, sis, gece, soğuk, fener ve termos",
+        "Kamp menüsü: uyku, 8 kademeli yükseltme atölyesi, mağaza, kampa hızlı dönüş",
+        "Fotoğraf modu: 5 filtre, pozlama, puanlama ve albüm",
+        "Harita, görevler ve 25 başarım"
+    ],
+    "changelog": [
+        {"version": "4", "date": "2026-12-17", "text": "Hava durumu, gece ve soğuk, kamp menüsü, atölye, fotoğraf filtreleri ve albüm, daha gerçekçi kamyonet."},
+        {"version": "3", "date": "2026-12-17", "text": "Sürülebilir kamyonet."},
+        {"version": "2", "date": "2026-12-17", "text": "Harita, mağaza, yeni silahlar, kaya çarpışması ve görevler."},
+        {"version": "1", "date": "2026-12-16", "text": "İlk sürüm."}
+    ],
+    "version": "4",
+    "gallery": ["ekran-1.jpg", "ekran-2.jpg", "ekran-3.jpg", "ekran-4.jpg", "ekran-5.jpg", "ekran-6.jpg"]
+}
+
+
+SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY, SEED_MU, SEED_GK, SEED_YV]
 
 
 def _empty(v):
