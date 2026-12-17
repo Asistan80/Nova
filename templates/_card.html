@@ -33,8 +33,8 @@
     <span class="cart-kind kind-{{ p.kind }}">{{ c.singular }}</span>
     <span class="cart-status">
       {% if p.kind == 'oyun' %}
-        <span class="pip {% if p.status != 'playable' %}off{% endif %}"></span>
-        {% if p.status == 'playable' %}Oynanabilir{% elif p.status == 'coming' %}Yakında{% else %}İndirilebilir{% endif %}
+        <span class="pip {% if p.status != 'playable' or not p.play_url %}off{% endif %}"></span>
+        {% if p.status == 'playable' and p.play_url %}Oynanabilir{% elif p.status == 'coming' %}Yakında{% else %}İndirilebilir{% endif %}
       {% else %}
         <span class="pip"></span>İndirilebilir
       {% endif %}
@@ -55,7 +55,7 @@
     {% endif %}
   </div>
   <div class="cart-actions">
-    {% if p.kind == 'oyun' and p.status == 'playable' %}
+    {% if p.kind == 'oyun' and p.status == 'playable' and p.play_url %}
       <a href="{{ p.play_url }}" class="mini-btn primary">Tarayıcıda Oyna</a>
       {% if p.download_file %}<a href="{{ url_for('download', slug=p.slug) }}" class="mini-btn">İndir</a>{% endif %}
     {% elif p.download_file %}
