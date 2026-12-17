@@ -1171,7 +1171,7 @@ SEED_YV = {
     "slug": "yaban-vadisi",
     "name": "Yaban Vadisi",
     "kind": "oyun",
-    "status": "playable",
+    "status": "download",
     "published": True,
     "youtube_url": "",
     "publish_at": None,
