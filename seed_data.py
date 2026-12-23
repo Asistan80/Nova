@@ -1203,7 +1203,106 @@ SEED_YV = {
 }
 
 
-SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY, SEED_MU, SEED_GK, SEED_YV]
+SEED_SA = {
+    "slug": "savas-arabasi",
+    "name": "Savaş Arabası Yarışı",
+    "kind": "oyun",
+    "status": "download",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": None,
+    "download_url": None,
+    "download_file": "Savas_Arabasi_Windows.zip",
+    "updated_at": "",
+    "cover": "savas-arabasi-oyun.png",
+    "tagline": "Mario Kart ile Twisted Metal karışımı: yarış, ateş et, boss'u devir",
+    "desc": "Godot ile yapılmış 3B savaşlı yarış oyunu. Rakiplerle yarışırken makineli tüfek, pompalı ve ağır topla ateş et; pistteki kutulardan füze, mayın, nitro, kalkan, tamir, yağ lekesi ve Füze Yağmuru topla. Her pistte yarışın ortasında bir boss araç çıkar. Garajda araç, silah ve geliştirme satın al. Tüm sesler ve müzikler kodla üretilmiştir. Windows için indirilebilir paket olarak sunulur.",
+    "tags": ["Godot", "3B", "Yarış", "Savaş"],
+    "features": [
+        "3 pist: Yeşil Vadi, Çöl Kanyonu, Kar Dağı",
+        "6 araç, 5 yapay zekâ rakip, 3 tur",
+        "Makineli tüfek, pompalı, ağır top ve 7 çeşit eşya",
+        "Her pistte boss araç, yok edince ödül",
+        "Drift ile nitro şarjı, ısınan silah, kalkan ve tamir",
+        "Garaj: araç, silah ve 6 kalıcı geliştirme",
+        "Mini harita, en iyi süre kaydı, efekt ve ses ayarları"
+    ],
+    "changelog": [
+        {"version": "2", "date": "2026-12-23", "text": "3 pist, boss araçlar, garaj, yeni silahlar ve eşyalar; menü yazısı hatası düzeltildi."},
+        {"version": "1", "date": "2026-12-22", "text": "İlk sürüm."}
+    ],
+    "version": "2",
+    "gallery": ["ekran-1.jpg", "ekran-2.jpg", "ekran-3.jpg", "ekran-4.jpg", "ekran-5.jpg"]
+}
+
+
+SEED_YK = {
+    "slug": "yildiz-kosusu",
+    "name": "Yıldız Koşusu",
+    "kind": "oyun",
+    "status": "download",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": None,
+    "download_url": None,
+    "download_file": "Yildiz_Kosusu_Windows.zip",
+    "updated_at": "",
+    "cover": "yildiz-kosusu-oyun.png",
+    "tagline": "Yarış hissi veren 3B roguelike uzay nişancısı",
+    "desc": "Godot ile yapılmış 3B uzay nişancısı. Dönen koridorlarda hızla ilerle, düşmanları vur, her bölgenin sonunda boss'la savaş ve seçtiğin yeteneklerle gemini güçlendir. Mağazadan silah ve gemi al, başarımları aç, efekt seviyesini ayarla. Müzik ve sesler kodla üretilmiştir. Windows için indirilebilir paket olarak sunulur.",
+    "tags": ["Godot", "3B", "Uzay", "Roguelike"],
+    "features": [
+        "6 bölge, her birinde farklı görünüm ve boss",
+        "Lazer, füze ve standart silahlar",
+        "Seçilen gemiler, mağaza ve yetenek seçimi",
+        "Başarımlar, yardım ekranı, ses ve efekt ayarları (Az/Orta/Çok)",
+        "Üretilmiş müzik ve ses efektleri"
+    ],
+    "changelog": [
+        {"version": "6", "date": "2026-12-22", "text": "Efekt seviyesi, yeni bölgeler, lazer ve füze, başarımlar, müzik."},
+        {"version": "1", "date": "2026-12-20", "text": "İlk sürüm."}
+    ],
+    "version": "6",
+    "gallery": ["ekran-1.jpg", "ekran-2.jpg", "ekran-3.jpg", "ekran-4.jpg", "ekran-5.jpg"]
+}
+
+
+SEED_TO = {
+    "slug": "tren-oyunu",
+    "name": "Tren Oyunu",
+    "kind": "oyun",
+    "status": "download",
+    "published": True,
+    "youtube_url": "",
+    "publish_at": None,
+    "play_url": None,
+    "download_url": None,
+    "download_file": "Tren_Oyunu_Windows.zip",
+    "updated_at": "",
+    "cover": "tren-oyunu-oyun.png",
+    "tagline": "Türkiye hatlarında gerçekçi 3B tren ve tramvay sürüşü",
+    "desc": "Godot ile yapılmış 3B tren oyunu. Gerçek tren fiziğiyle istasyonlar arası yolculuk yap, yolcu ve yük görevlerini tamamla, tramvayla şehir içi sefer yap. Sinyaller, karşıdan gelen trenler, hava durumu ve hat olayları, garaj yükseltmeleri ve başarımlar var. Windows için indirilebilir paket olarak sunulur.",
+    "tags": ["Godot", "3B", "Tren", "Simülasyon"],
+    "features": [
+        "Gerçekçi tren fiziği: gaz, fren, sinyal, çift hat",
+        "Yolcu, yük ve tramvay görevleri",
+        "Yağmur, sis ve kar; hat üzerinde olaylar",
+        "Garaj yükseltmeleri, farklı tren çeşitleri",
+        "Serbest kamera, 16 başarım",
+        "Gerçek 3B modeller ve animasyonlu yolcular"
+    ],
+    "changelog": [
+        {"version": "6", "date": "2026-12-20", "text": "Daha gerçekçi ses, tam ekran, tramvay, yolcu animasyonları."},
+        {"version": "1", "date": "2026-12-18", "text": "İlk sürüm."}
+    ],
+    "version": "6",
+    "gallery": ["ekran-1.jpg", "ekran-2.jpg", "ekran-3.jpg", "ekran-4.jpg", "ekran-5.jpg"]
+}
+
+
+SEEDS = [TAKIMADA, OMUR, GECE, FENER, TELSIZ, KAYIP, SAATCI, SEED_PK, SEED_KA, SEED_AG, SEED_SV, SEED_RW, SEED_AM, SEED_DK, SEED_KAL, SEED_MP, SEED_KC, SEED_FA, SEED_YY, SEED_MJ, SEED_PALMIYE, SEED_PB, SEED_PT, SEED_PL, SEED_PC, SEED_PV, SEED_PY, SEED_MU, SEED_GK, SEED_YV, SEED_SA, SEED_YK, SEED_TO]
 
 
 def _empty(v):
